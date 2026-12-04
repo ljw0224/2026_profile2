@@ -402,7 +402,7 @@ main .sec + .sec {
    카드를 화면 너비에 맞춰 자동으로 나열하고, 둥근 모서리와 그림자, 마우스를 올렸을 때의 효과를 정합니다. 
    선택된 분류 버튼이 구분되게 합니다.
 */
-filters {
+.filters {
    display: flex;
    flex-wrap: wrap;
    gap: .6rem;
